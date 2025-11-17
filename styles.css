@@ -1,0 +1,40 @@
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.list li {
+    list-style: none;
+    border: 1px solid darkslateblue;
+    border-radius: 6px;
+    padding: 10px 15px;
+}
+
+a {
+    font-size: 18px;
+    font-family: Calibri, sans-serif;
+}
+
+.back {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+
+    svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+pre {
+	 background-color: #f4f4f4;
+	 padding: 15px;
+	 border-radius: 6px;
+	 overflow-x: auto;
+}
